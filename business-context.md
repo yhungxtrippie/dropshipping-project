@@ -38,7 +38,7 @@ Because it is charged per *parcel* and not per unit, multi-unit bundles spread i
 ### Import
 - Duty varies by HS code — check per product. Water filtering/purifying under **HS 8421.21 is free of general duty**.
 - VAT: `[(customs value + 10%) + duty] x 15%`
-- If VAT-registered, input VAT is recoverable — worth roughly 14% on landed cost. **[VERIFY: registration status not confirmed]**
+- **NOT VAT-registered — confirmed 2026-12-13.** Input VAT is therefore **not** recoverable, and all landed costs and margins in the reports are computed on that basis. They are correct as they stand.
 
 ### Payments — CONFIRMED 2026-12-13: Yoco
 
@@ -82,8 +82,20 @@ Defensible: **chlorine reduction**. Not defensible: hair loss, curing anything, 
 
 ## Open items
 
-1. Actual payment-gateway rate
-2. VAT registration status — still unconfirmed, worth about R40/order on the hero bundle
 3. SA review data — Takealot could not be reached in research; review counts, ratings and complaint themes are unverified
 4. Real Alibaba quotes for head and cartridge, and whether the cartridge is proprietary
 5. Brand name
+
+## VAT strategy — decided 2026-12-13
+
+**Status: not registered.** Correct for now, and worth staying that way deliberately.
+
+**2026 thresholds** (changed 1 April 2026 — older advice citing R1m / R50,000 is out of date):
+- **Compulsory registration: R2.3 million** in taxable supplies over any consecutive 12-month period
+- **Voluntary registration: R120,000** per annum
+
+**Do not register voluntarily.** This is a B2C business, so customers cannot reclaim VAT. Registering would mean remitting 15/115 of each sale — **R117 on an R899 order** — while recovering only about **R40** of input VAT on landed cost and gateway fees. Net cost of voluntary registration: **about R77 per order**, unless prices rise 15% and take the conversion hit.
+
+**The ceiling to plan for:** at a blended order value around R800, R2.3 million is roughly **2,875 orders a year, or about 240 a month**. Registration becomes compulsory above that.
+
+**When that day comes:** the real hit is ~R77 per order, not the full R117, because input VAT becomes recoverable at the same time. Budget for a price review rather than a margin shock.
