@@ -40,8 +40,19 @@ Because it is charged per *parcel* and not per unit, multi-unit bundles spread i
 - VAT: `[(customs value + 10%) + duty] x 15%`
 - If VAT-registered, input VAT is recoverable — worth roughly 14% on landed cost. **[VERIFY: registration status not confirmed]**
 
-### Payments
-**[VERIFY: actual gateway and rate not confirmed.]** Now that fulfilment is local and the market is SA-only, a local gateway (Yoco, PayFast, Ozow, Capitec Pay) likely beats PayPal. Shopify adds a third-party gateway fee on top — state the plan assumption whenever you use it.
+### Payments — CONFIRMED 2026-12-13: Yoco
+
+**Yoco Core plan** (no monthly fee): **2.95% + R2.00 per transaction, excl. VAT.**
+With 15% VAT on the fee that is an effective **3.39% + R2.30**.
+
+**Shopify adds 2% on top** — Shopify Payments is not available in South Africa, so every third-party gateway carries the Basic-plan surcharge.
+
+**Total cost of taking money: ~5.39% + R2.30 per order.**
+
+Plan notes:
+- Yoco Plus (R249/mo, 2.85%) only pays for itself above ~R249,000/month in card revenue. Stay on Core.
+- Shopify Grow cuts the surcharge from 2% to 1%, costing roughly R716/month more. Break-even is about **R71,600/month revenue** — upgrade at that point, not before.
+- International cards cost 3.50% + R2.00 on Core. Irrelevant while SA-only.
 
 ### FX
 USD/ZAR mid-market **R17.45** at 5–6 Dec 2026. Cost at **R17.90** to cover bank spread. Re-check before any new pricing work.
@@ -72,7 +83,7 @@ Defensible: **chlorine reduction**. Not defensible: hair loss, curing anything, 
 ## Open items
 
 1. Actual payment-gateway rate
-2. VAT registration status
+2. VAT registration status — still unconfirmed, worth about R40/order on the hero bundle
 3. SA review data — Takealot could not be reached in research; review counts, ratings and complaint themes are unverified
 4. Real Alibaba quotes for head and cartridge, and whether the cartridge is proprietary
 5. Brand name

@@ -140,3 +140,37 @@ Three ways out, in order of preference:
 
 ## 10. Next action
 Run §9. Bring back the Takealot review themes and the real Alibaba quotes, and I'll finalise pricing, then brief the brand strategist on positioning and the subscription mechanic.
+
+---
+
+# ADDENDUM — 2026-12-13, gateway confirmed
+
+Gateway confirmed as **Yoco Core**: 2.95% + R2.00 excl. VAT = **3.39% + R2.30** effective.
+**Shopify adds 2%** (Basic plan, no Shopify Payments in SA).
+**Total cost of taking money: ~5.39% + R2.30 per order** — higher than the 3% assumed in §4.
+
+All margins below are recomputed on that basis. Landed costs unchanged (R146/head, R17.70/cartridge).
+
+| Offer | Price | COGS | Aramex | Yoco | Shopify 2% | **Gross margin** | % |
+|---|---|---|---|---|---|---|---|
+| Hero: head + 6 cartridges | R899 | R252.20 | R95 | R32.78 | R17.98 | **R501** | 55.7% |
+| 2 heads + 8 cartridges | R1,499 | R433.60 | R95 | R53.12 | R29.98 | **R887** | 59.2% |
+| Cartridge 4-pack | R699 | R70.80 | R95 | R26.00 | R13.98 | **R493** | 70.6% |
+| Cartridge 2-pack | R399 | R35.40 | R95 | R23.81* | R7.98 | **R245** | 61.4% |
+| Single cartridge | R249 | R17.70 | R95 | R10.74 | R4.98 | **R121** | 48.4% |
+
+\* combined Yoco + Shopify shown in the 2-pack row's fee columns
+
+## What changes against the thresholds
+
+- **Hero at R899 still clears comfortably** — R501 vs the R250 floor. Break-even CPA R501.
+- **4-pack is the profit engine** at R493 on a near-zero-CAC reorder. Unchanged conclusion.
+- **2-pack now lands at R245, just under the R250 floor.** Either price it at **R429** (lifts margin to ~R273) or drop it and make the 4-pack the only multi-buy.
+- **Do not sell single cartridges at R249.** R121 margin, 48% — fails both thresholds. Aramex alone eats 38% of the order. If a single must exist for optics, price it at R299 and steer hard to the 4-pack.
+
+## If VAT-registered
+
+Input VAT recoverable on landed cost and on Yoco's fee: landed drops to R125/head and R15.20/cartridge.
+Hero bundle margin becomes **R541** (60.2%) — an improvement of **R40 per order**, not the ~R70 estimated earlier.
+
+**Still unconfirmed.** Worth about R40 x expected order volume.
