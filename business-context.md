@@ -1,0 +1,78 @@
+# Business Context — single source of truth
+
+**Last updated: 2026-12-13.** Supersedes every earlier version.
+
+## The business
+
+A new **South-Africa-only** ecommerce brand. Brand name not yet chosen.
+
+The owner is based in **Cape Town** and also runs **Scaleable**, a Meta ads agency — so he knows Meta advertising well. Don't explain ad basics.
+
+### What changed, and when
+
+**Tag & Tidy is scrapped** (2026-12-13). The previous model — US-only, single label-printer product, CJdropshipping fulfilment, USD on PayPal — is finished. Do not price, plan or write against it.
+
+## The model now
+
+- **Market: South Africa only.** No US market in scope.
+- **Fulfilment: own stock.** Inventory is imported to him in Cape Town in bulk, and he fulfils every order himself via **Aramex Store-to-Door**. This is not cross-border dropshipping.
+- **Supplier: Temu for validation, Alibaba/1688 for bulk.** Temu is retail pricing with no volume break, no custom packaging and no SKU stability — and Temu ships to SA consumers directly at the same price, so customers can undercut the store from its own supplier. Use Temu for a sample and a first 20–50 units only.
+- **Ad channel: Meta** (Facebook + Instagram), sole channel.
+- **Platform: Shopify.**
+
+## What the product must be
+
+Set by the owner, 2026-12-13:
+
+1. **A consumable** — something that genuinely runs out, so customers return to buy again. Repeat purchase is a selection criterion, not an afterthought. Any product research must model returning-customer economics (LTV), not just first-order margin.
+2. **Value delivered through a multi-buy deal** — "pay 2 for less" — while still profiting on the bundle.
+3. **Capable of becoming a recognisable brand**, not a one-product store.
+
+## Cost structure
+
+### Fulfilment
+**Aramex Store-to-Door: ~R90–R100 flat per parcel.** Road, not next-day. R1,000 GIT cover. **The item must physically fit inside the plastic sleeve** — a hard filter on product size.
+
+Because it is charged per *parcel* and not per unit, multi-unit bundles spread it. On a single cheap item it can be 30–40% of revenue; across a 4-pack, under 15%. **The multi-buy discount is partly funded by shipping leverage**, not pure margin give-away.
+
+### Import
+- Duty varies by HS code — check per product. Water filtering/purifying under **HS 8421.21 is free of general duty**.
+- VAT: `[(customs value + 10%) + duty] x 15%`
+- If VAT-registered, input VAT is recoverable — worth roughly 14% on landed cost. **[VERIFY: registration status not confirmed]**
+
+### Payments
+**[VERIFY: actual gateway and rate not confirmed.]** Now that fulfilment is local and the market is SA-only, a local gateway (Yoco, PayFast, Ozow, Capitec Pay) likely beats PayPal. Shopify adds a third-party gateway fee on top — state the plan assumption whenever you use it.
+
+### FX
+USD/ZAR mid-market **R17.45** at 5–6 Dec 2026. Cost at **R17.90** to cover bank spread. Re-check before any new pricing work.
+
+## Thresholds
+
+- **No-go:** gross margin before ads under about **R250**, or under **60%**.
+- Given Aramex at ~R95 flat, the realistic **retail floor is around R550 per order**.
+- Perceived value must be at least **3x landed cost**.
+- Break-even CPA = gross margin before ads.
+
+## Assumptions in force (owner has not confirmed)
+
+- First bulk import budget: **R10,000–R30,000** (~100–200 units)
+- Target bundle order value: **R550–R900**
+
+## Current product under evaluation
+
+**15-stage filtered showerhead + replacement cartridge system.** Razor-and-blade: 3-month cartridge life means ~4 repeat purchases a year.
+
+Scored **29/35 — GO with one structural condition**: if the cartridge is a standard universal size, customers refill with R68 generics and the repeat-purchase model collapses. Launch on subscription convenience; budget toward a proprietary housing.
+
+Full research: `reports/product-researcher/2026-12-13-sa-consumable-shower-filtration.md`
+
+### Claim discipline for this product
+Defensible: **chlorine reduction**. Not defensible: hair loss, curing anything, or removing calcium/magnesium (no shower filter does — hardness stays). Health claims risk ASA complaints and Meta rejections.
+
+## Open items
+
+1. Actual payment-gateway rate
+2. VAT registration status
+3. SA review data — Takealot could not be reached in research; review counts, ratings and complaint themes are unverified
+4. Real Alibaba quotes for head and cartridge, and whether the cartridge is proprietary
+5. Brand name
