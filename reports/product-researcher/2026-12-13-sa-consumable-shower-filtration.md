@@ -174,3 +174,52 @@ Input VAT recoverable on landed cost and on Yoco's fee: landed drops to R125/hea
 Hero bundle margin becomes **R541** (60.2%) — an improvement of **R40 per order**, not the ~R70 estimated earlier.
 
 **Still unconfirmed.** Worth about R40 x expected order volume.
+
+---
+
+# ADDENDUM 2 — 2026-12-13, demand volume and product quality
+
+Closing two of the owner's original criteria: **how much is actually being sold**, and **product quality / what buyers complain about**.
+
+**Source caveat:** Takealot remains unreachable, so there is still **no SA-specific review data**. The figures below are US Amazon. Sales volume does not transfer to SA, but the *failure modes* are product physics, not market preference — pressure drop and leaks behave the same on a Cape Town shower arm.
+
+## Demand — units actually moving (US Amazon, "bought in past month")
+
+| Product | Units/month | Badge |
+|---|---|---|
+| **Aquabliss SF100 Chrome** | **10,000+** | Best Seller, Amazon's Choice, Overall Pick |
+| MyHalos filtered shower head | 4,000+ | Best Seller in Showerhead Filters |
+| 20-stage filter + 2 cartridges | 2,000–3,000+ | Best Seller in Showerhead Filters |
+| All-Metal Shower Filter Pro | 2,000+ | — |
+| weAQUA heavy-duty filter | 1,000+ | — |
+
+About 2,000 results compete on the "shower filter" keyword.
+
+**Read:** a single SKU moving 10,000 units a month is not a trend product, it is an established category with repeat demand. This is the strongest demand evidence in the whole report. It also confirms the category is **contested**, consistent with the saturation score of 2/5.
+
+## Quality — what buyers actually complain about
+
+Ranked by frequency in negative reviews:
+
+1. **Water pressure drop — the dominant complaint.** Cited in roughly **33% of all reviews and 38% of one-star reviews**. Usually *gradual*: one buyer reported normal pressure initially, then a drastic drop after about 2 months. Root cause is a clogging cartridge, not the housing.
+2. **Leaks at the connection.** 46 reviews, 28 of them one-star. "Leaking from first use", and "it leaks no matter how much thread tape I use".
+3. **Cartridge life shorter than advertised.** On hard water, closer to **4 months than the 6 on the packaging**.
+4. **"No noticeable difference."** Buyers can't perceive the benefit, so they conclude it doesn't work.
+5. **Replacement cartridge cost.**
+
+## What this changes about the product and the offer
+
+**a) Pressure is the make-or-break spec.** Source a model with a published flow rate and test it on the sample before committing. If pressure drops noticeably, kill the SKU — in SA, where many homes already have weak pressure, this complaint alone would sink the brand's reviews.
+
+**b) Ship it leak-proof.** Include **PTFE thread tape and a spare washer in the box**, with one line of fitting instructions. Costs cents, removes the second-biggest complaint, and no competitor at this price does it.
+
+**c) Say 3 months, not 6.** Hard-water reality is ~4 months. Advertising 3 is honest, beats expectations, and *increases* reorder frequency — the model wants more refills, not fewer. Over-promising on cartridge life creates exactly the "it stopped working" review that kills a brand.
+
+**d) SOLVE "no noticeable difference" — include a free chlorine test strip.** This is the highest-leverage idea in this report. The #4 complaint is a *perception* problem, not a performance one. A test strip costs a few cents, lets the customer **see** chlorine before and after on day one, converts the sceptic, and produces exactly the kind of UGC and review content that sells the next unit. It also directly feeds the 3-second Meta demo.
+
+**e) The complaint list is the creative brief.** "Doesn't kill your pressure", "doesn't leak", "see it working on day one" are three ad angles taken straight from competitors' one-star reviews.
+
+## Revised flags
+
+- **Pressure drop is now the top delivery risk**, ahead of fitment. Delivery-risk score drops from 4/5 to **3/5**. Overall score **28/35** — verdict unchanged at GO with the §7 condition.
+- SA review data is still unverified and remains the largest gap in this report.
